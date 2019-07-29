@@ -1,6 +1,8 @@
 ## 1. Deploy API
 1. VS 2017 - New Project - Echo Bot (Bot Framework v4)
-![Echo Bot Project Template](C:\Users\nidhish.th\Desktop\New folder\1-NewProject.png) 
+2. Build & Run Project
+3. Test on emulator
+4. Publish Bot to Azure
 
 ## 2. Register Bot & Redeploy API
 
