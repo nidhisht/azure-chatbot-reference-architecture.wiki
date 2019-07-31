@@ -1,9 +1,11 @@
 # Index
+[1. Create, Build and Test Echo Bot locally](#Create,-Build-and-Test-Echo-Bot-locally)
+
 [3. Publish Bot to Azure](#Publish-Bot-to-Azure)
 
 [4. Test Echo Bot in Web Chat](#Test-Echo-Bot-in-Web-Chat)
 
-## 1. Create, Build & Test Echo Bot locally
+## Create, Build and Test Echo Bot locally
 1. VS 2017 - New Project - Echo Bot (Bot Framework v4)
 ![](https://user-images.githubusercontent.com/42999787/62184826-61868300-b37d-11e9-8ccc-be5c2256e970.png)
 
