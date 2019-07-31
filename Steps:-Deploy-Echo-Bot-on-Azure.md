@@ -51,3 +51,6 @@
 
 ## Test Echo Bot in Web Chat
 ![](https://user-images.githubusercontent.com/42999787/62190073-1d4fae80-b38e-11e9-84ca-f8e2139ba5a1.png)
+
+
+[Top](#Index)
