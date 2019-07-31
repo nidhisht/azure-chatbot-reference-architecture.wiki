@@ -4,7 +4,7 @@
 ### 3. Publish Bot to Azure
 ### 4. Test Echo Bot in Web Chat
 --
-[create an anchor](##1.-Create,-Build-&-Test-Echo-Bot-locally)
+[create an anchor](#1.-Create,-Build-&-Test-Echo-Bot-locally)
 
 ## 1. Create, Build & Test Echo Bot locally
 1. VS 2017 - New Project - Echo Bot (Bot Framework v4)
