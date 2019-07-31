@@ -38,7 +38,8 @@
 
 #### Note: 
 App Service - Bot project code to be published in app service. This provides an endpoint to be consumed in Bot service.
-Bot Service - Microsoft App ID and password are configured here. Channel registration to be done here.
+
+Web App Bot - Microsoft App ID and password are configured here. Channel registration to be done here.
 
 ## Publish Bot to Azure
 [Top](#Index)
