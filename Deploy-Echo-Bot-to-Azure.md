@@ -12,10 +12,13 @@
 
 ## 2. Create Azure resources
 1. Go to Azure portal - Add new resource
-
+![](https://user-images.githubusercontent.com/42999787/62187305-8b907300-b386-11e9-973f-e359272033b0.png)
 2. Add Web App Bot
-
+![](https://user-images.githubusercontent.com/42999787/62187308-8d5a3680-b386-11e9-93be-4ded65af39ce.png)
 3. Create Web App Bot
+![](https://user-images.githubusercontent.com/42999787/62187310-90edbd80-b386-11e9-9f82-e2ee9e758968.png)
+4. Azure Resources
+
 
 ## 3. Update Echo Bot App settings & republish Bot
 
