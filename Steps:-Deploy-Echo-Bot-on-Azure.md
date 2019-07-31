@@ -1,11 +1,13 @@
 # Index
-[1. Create, Build and Test Echo Bot locally](#Create,-Build-and-Test-Echo-Bot-locally)
+[1. Create and Test Echo Bot locally](#Create-and-Test-Echo-Bot-locally)
+
+[2. Create Azure resources](#Create-Azure-resources)
 
 [3. Publish Bot to Azure](#Publish-Bot-to-Azure)
 
 [4. Test Echo Bot in Web Chat](#Test-Echo-Bot-in-Web-Chat)
 
-## Create, Build and Test Echo Bot locally
+## Create and Test Echo Bot locally
 1. VS 2017 - New Project - Echo Bot (Bot Framework v4)
 ![](https://user-images.githubusercontent.com/42999787/62184826-61868300-b37d-11e9-8ccc-be5c2256e970.png)
 
@@ -17,7 +19,7 @@
 ![](https://user-images.githubusercontent.com/42999787/62186200-f8a20980-b382-11e9-9fe3-d33d235a9a71.png)
 ![](https://user-images.githubusercontent.com/42999787/62186221-0fe0f700-b383-11e9-94f1-aa634877d1ee.png)
 
-## 2. Create Azure resources
+## Create Azure resources
 1. Go to Azure portal - Add new resource
 ![](https://user-images.githubusercontent.com/42999787/62187305-8b907300-b386-11e9-973f-e359272033b0.png)
 
@@ -54,4 +56,5 @@
 
 
 [Top](#Index)
-[1. Create, Build and Test Echo Bot locally](#Create,-Build-and-Test-Echo-Bot-locally)
+
+[1. Create and Test Echo Bot locally](#Create-and-Test-Echo-Bot-locally)
