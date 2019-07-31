@@ -26,13 +26,19 @@
 ### Note: Publish the bot to Azure App Service
 
 ## 3. Update Echo Bot App settings & republish Bot
+1. Web App Bot
+![](https://user-images.githubusercontent.com/42999787/62189354-5a1aa600-b38c-11e9-916f-3b99cb5c38cb.png)
+2. Web App Bot - Settings (Microsoft App ID)
 ![](https://user-images.githubusercontent.com/42999787/62189383-6ef73980-b38c-11e9-8a94-4850d0faa641.png)
+3. Web App Bot - Get Microsoft App Password)
 ![](https://user-images.githubusercontent.com/42999787/62189347-58e97900-b38c-11e9-84b4-4fbedc08cc66.png)
 ![](https://user-images.githubusercontent.com/42999787/62189348-59820f80-b38c-11e9-91ef-12e1c41f50ea.png)
 ![](https://user-images.githubusercontent.com/42999787/62189349-59820f80-b38c-11e9-9b8a-c6dd602161fa.png)
 ![](https://user-images.githubusercontent.com/42999787/62189350-59820f80-b38c-11e9-8a0a-725dbef6209e.png)
+4. Update AppSetting.Json in Echo Bot Project
 ![](https://user-images.githubusercontent.com/42999787/62189352-59820f80-b38c-11e9-8942-c4aa5f4b7532.png)
+5. Publish the Bot project
 ![](https://user-images.githubusercontent.com/42999787/62189353-5a1aa600-b38c-11e9-99e8-391fbce25b33.png)
-![](https://user-images.githubusercontent.com/42999787/62189354-5a1aa600-b38c-11e9-916f-3b99cb5c38cb.png)
+
 
 ## 4. Test Echo Bot in Web Chat/Emulator
