@@ -35,7 +35,10 @@
 4. Azure Resources
 ![](https://user-images.githubusercontent.com/42999787/62187563-66e8cb00-b387-11e9-9cbb-8454a763fce4.png)
 ![](https://user-images.githubusercontent.com/42999787/62187567-6bad7f00-b387-11e9-9b6c-db25dce32d5a.png)
-### Note: Publish the bot to Azure App Service
+
+#### Note: 
+App Service - Bot project code to be published in app service. This provides an endpoint to be consumed in Bot service.
+Bot Service - Microsoft App ID and password are configured here. Channel registration to be done here.
 
 ## Publish Bot to Azure
 [Top](#Index)
