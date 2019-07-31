@@ -1,7 +1,7 @@
 # Index
 [3. Publish Bot to Azure](#Publish-Bot-to-Azure)
 
-[4. Test Echo Bot in Web Chat](#4. Test-Echo-Bot-in-Web-Chat)
+[4. Test Echo Bot in Web Chat](#Test-Echo-Bot-in-Web-Chat)
 
 ## 1. Create, Build & Test Echo Bot locally
 1. VS 2017 - New Project - Echo Bot (Bot Framework v4)
@@ -47,5 +47,5 @@
 5. Publish the Bot project
 ![](https://user-images.githubusercontent.com/42999787/62189353-5a1aa600-b38c-11e9-99e8-391fbce25b33.png)
 
-## 4. Test Echo Bot in Web Chat
+## Test Echo Bot in Web Chat
 ![](https://user-images.githubusercontent.com/42999787/62190073-1d4fae80-b38e-11e9-84ca-f8e2139ba5a1.png)
