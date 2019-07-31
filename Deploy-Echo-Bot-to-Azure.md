@@ -28,7 +28,7 @@
 1. Web App Bot
 ![](https://user-images.githubusercontent.com/42999787/62189354-5a1aa600-b38c-11e9-916f-3b99cb5c38cb.png)
 
-2. Web App Bot - Settings (Microsoft App ID)
+2. Web App Bot - Settings - Get Microsoft App ID
 ![](https://user-images.githubusercontent.com/42999787/62189347-58e97900-b38c-11e9-84b4-4fbedc08cc66.png)
 
 3. Web App Bot - Get Microsoft App Password
@@ -42,5 +42,5 @@
 5. Publish the Bot project
 ![](https://user-images.githubusercontent.com/42999787/62189353-5a1aa600-b38c-11e9-99e8-391fbce25b33.png)
 
-## 4. Test Echo Bot in Web Chat/Emulator
+## 4. Test Echo Bot in Web Chat
 ![](https://user-images.githubusercontent.com/42999787/62190073-1d4fae80-b38e-11e9-84ca-f8e2139ba5a1.png)
