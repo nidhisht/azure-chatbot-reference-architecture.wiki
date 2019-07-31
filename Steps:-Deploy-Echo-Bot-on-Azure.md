@@ -1,5 +1,5 @@
 # Index
-[3. Publish Bot to Azure](#3.-Publish-Bot-to-Azure)
+[3. Publish Bot to Azure](#Publish-Bot-to-Azure)
 
 ## 1. Create, Build & Test Echo Bot locally
 1. VS 2017 - New Project - Echo Bot (Bot Framework v4)
@@ -27,7 +27,7 @@
 ![](https://user-images.githubusercontent.com/42999787/62187567-6bad7f00-b387-11e9-9b6c-db25dce32d5a.png)
 ### Note: Publish the bot to Azure App Service
 
-## 3. Publish Bot to Azure
+## Publish Bot to Azure
 1. Web App Bot
 ![](https://user-images.githubusercontent.com/42999787/62189354-5a1aa600-b38c-11e9-916f-3b99cb5c38cb.png)
 
